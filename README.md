@@ -1,8 +1,9 @@
 # an enhanced Node.js REPL
 
-provides:
+A set of files to give you an enhanced Node.js REPL experience, with the following improvements:
 - timestamped prompts
-- `j_typeof` (as a function), which detects and reveals more types than your standard `typeof`
+- a built-in `j_typeof` _function_, which detects and reveals more types than the standard `typeof` _operator_
+- fix for `.clear` (you don't need to `.exit` and restart the REPL)
 
 ## Usage
 
